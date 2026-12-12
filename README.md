@@ -35,7 +35,16 @@ with one of the keywords listed above:
     <script src="https://gusbus.space/smallweb-subway.js/KEYWORD.js"></script>
     <smallweb-subway-KEYWORD></smallweb-subway-KEYWORD>
     ```
-
+Or, if your page is a transfer node (and the transfer station widget has been codified!),
+you can use a transfer widget like so:
+    
+```html
+    <script src="https://gusbus.space/smallweb-subway.js/LINE1.js"></script>
+    <script src="https://gusbus.space/smallweb-subway.js/LINE2.js"></script>
+    <script src="https://gusbus.space/smallweb-subway.js/transfers.js"></script>
+    <smallweb-subway-LINE1_LINE2></smallweb-subway-LINE1_LINE2>
+```
+    
 3. Once you see the widget appear on your site, the buttons won't work until
 your site's info is added to the right list. Have this info
 (URL of page with widget, title of page, author name/alias)
